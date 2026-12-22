@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты | Автосалон DRIVE MOTORS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">DRIVE<span>MOTORS</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О салоне</a></li>
+        <li><a href="catalog.html">Каталог авто</a></li>
+        <li><a href="services.html">Услуги и сервис</a></li>
+        <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Контакты и запись на тест-драйв</h1>
+
+    <div class="contacts-layout">
+      <!-- Левая колонка: форма заявки -->
+      <section>
+        <h2>Записаться на тест-драйв или сервис</h2>
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Ваше имя:</label>
+            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Номер телефона:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 000-00-00" required>
+          </div>
+
+          <div class="form-group">
+            <label for="model">Выберите модель или услугу:</label>
+            <select id="model" name="model">
+              <option value="bmw">Тест-драйв: BMW 5 Series</option>
+              <option value="porsche">Тест-драйв: Porsche Carrera T</option>
+              <option value="apex">Тест-драйв: Apex Sport GT</option>
+              <option value="urban">Тест-драйв: Urban Cross X5</option>
+              <option value="titan">Тест-драйв: Titan Offroad 4x4</option>
+              <option value="volt">Тест-драйв: Volt Future EV</option>
+              <option value="service">Запись на ТО / сервис</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="comment">Комментарий или желаемое время:</label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Удобно в субботу после 14:00"></textarea>
+          </div>
+
+          <!-- Кнопка на чистом HTML+CSS без JavaScript -->
+          <a href="#success-message" class="btn">Отправить заявку</a>
+
+          <!-- Сообщение, которое появляется при нажатии -->
+          <div id="success-message" class="success-box">
+            <span class="check-icon">✓</span>
+            <div>
+              <strong>Сообщение отправлено успешно!</strong>
+              <p>Менеджер свяжется с вами в течение 15 минут.</p>
+              <a href="#close" class="close-notice">Скрыть уведомление</a>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- Правая колонка: блок «Как нас найти» -->
+      <section>
+        <h2>Как нас найти</h2>
+        <div class="info-box">
+          <h3>Главный шоурум и сервис</h3>
+          <ul class="info-list">
+            <li><strong>Адрес:</strong> г. Москва, Автомобильный проезд, д. 15, стр. 1</li>
+            <li><strong>Телефон:</strong> +7 (495) 123-45-67</li>
+            <li><strong>Режим работы:</strong> Ежедневно с 09:00 до 21:00</li>
+            <li><strong>Электронная почта:</strong> info@drivemotors-example.ru</li>
+          </ul>
+
+          <h3>Отделы автосалона</h3>
+          <ul class="info-list">
+            <li><strong>Отдел продаж:</strong> доб. 101</li>
+            <li><strong>Кредитование и Trade-In:</strong> доб. 102</li>
+            <li><strong>Сервисный центр и ТО:</strong> доб. 103</li>
+          </ul>
+
+          <p class="parking-note">Для посетителей предусмотрена бесплатная охраняемая парковка перед входом в автосалон.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="logo">DRIVE<span>MOTORS</span></a>
+        <p>Официальный дилер и центр продаж проверенных автомобилей с гарантией качества.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Навигация</h3>
+        <ul class="footer-nav">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О салоне</a></li>
+          <li><a href="catalog.html">Каталог авто</a></li>
+          <li><a href="services.html">Услуги и сервис</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Контакты</h3>
+        <ul class="footer-contacts">
+          <li>г. Москва, Автомобильный проезд, д. 15</li>
+          <li>Тел.: +7 (495) 123-45-67</li>
+          <li>Ежедневно: 09:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Автосалон DRIVE MOTORS. Заверюха Артём, группа 9/1-РПО-26/1</p>
+    </div>
+  </footer>
+
+</body>
+</html>
